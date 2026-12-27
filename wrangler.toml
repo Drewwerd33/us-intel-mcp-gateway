@@ -29,3 +29,7 @@ service = "us-geo-climate-intel-api"
 [[services]]
 binding = "TRANSPORT_ENERGY_API"
 service = "us-transport-energy-intel-api"
+
+[[services]]
+binding = "AGRI_FOOD_COMMERCE_API"
+service = "us-agri-food-commerce-intel-api"

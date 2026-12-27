@@ -6,6 +6,7 @@ interface Env {
   DEV_OSS_API: Fetcher;
   GEO_CLIMATE_API: Fetcher;
   TRANSPORT_ENERGY_API: Fetcher;
+  AGRI_FOOD_COMMERCE_API: Fetcher;
 }
 
 interface Backend {
@@ -36,6 +37,7 @@ const BACKENDS: Backend[] = [
   { key: 'DEV_OSS_API', prefix: 'dev', origin: 'https://us-dev-oss-intel-api.usb2bintel.workers.dev' },
   { key: 'GEO_CLIMATE_API', prefix: 'geo', origin: 'https://us-geo-climate-intel-api.usb2bintel.workers.dev' },
   { key: 'TRANSPORT_ENERGY_API', prefix: 'transport', origin: 'https://us-transport-energy-intel-api.usb2bintel.workers.dev' },
+  { key: 'AGRI_FOOD_COMMERCE_API', prefix: 'agri', origin: 'https://us-agri-food-commerce-intel-api.usb2bintel.workers.dev' },
 ];
 
 const CORS_HEADERS: Record<string, string> = {
@@ -153,7 +155,7 @@ export default {
         JSON.stringify({
           ok: routes.length >= 30,
           service: 'us-intel-mcp-gateway',
-          version: '1.0.0',
+          version: '1.1.0',
           backends: BACKENDS.length,
           totalTools: routes.length,
           mcp: `${origin}/mcp`,
@@ -169,7 +171,7 @@ export default {
           serverInfo: {
             name: 'us-intel-mcp-gateway',
             title: 'US Public Data Intel — Unified MCP Gateway',
-            version: '1.0.0',
+            version: '1.1.0',
             description: 'Single Streamable HTTP MCP endpoint aggregating all 7 US Public Data Intel Workers.',
           },
           transport: { type: 'streamable-http', endpoint: `${origin}/mcp` },
@@ -219,7 +221,7 @@ export default {
         return reply({
           protocolVersion: '2025-03-26',
           capabilities: { tools: {} },
-          serverInfo: { name: 'us-intel-mcp-gateway', version: '1.0.0' },
+          serverInfo: { name: 'us-intel-mcp-gateway', version: '1.1.0' },
         });
       }
       if (method === 'notifications/initialized') return new Response(null, { status: 202, headers: CORS_HEADERS });
