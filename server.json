@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.drewwerd33/us-intel-mcp-gateway",
+  "title": "US Public Data Intel — Unified 39-Tool MCP Gateway",
+  "description": "Single Streamable HTTP MCP endpoint exposing 39 live US B2B, legal, macro, health, dev & geo tools.",
+  "repository": {
+    "url": "https://github.com/Drewwerd33/us-intel-mcp-gateway",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp-gateway.usb2bintel.workers.dev/mcp"
+    }
+  ]
+}

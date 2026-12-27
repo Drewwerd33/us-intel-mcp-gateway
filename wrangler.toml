@@ -1,0 +1,31 @@
+name = "mcp-gateway"
+main = "src/index.ts"
+compatibility_date = "2025-12-01"
+
+[[services]]
+binding = "B2B_API"
+service = "us-b2b-intel-api"
+
+[[services]]
+binding = "LEGAL_API"
+service = "us-legal-intel-api"
+
+[[services]]
+binding = "MACRO_API"
+service = "us-macro-intel-api"
+
+[[services]]
+binding = "SCIENCE_API"
+service = "us-science-health-intel-api"
+
+[[services]]
+binding = "DEV_OSS_API"
+service = "us-dev-oss-intel-api"
+
+[[services]]
+binding = "GEO_CLIMATE_API"
+service = "us-geo-climate-intel-api"
+
+[[services]]
+binding = "TRANSPORT_ENERGY_API"
+service = "us-transport-energy-intel-api"
